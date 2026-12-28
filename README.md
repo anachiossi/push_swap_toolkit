@@ -4,6 +4,18 @@
 
 Tools for testing and visualizing your push_swap project.
 
+![The visualizer sorting 100 numbers](docs/visualizer.gif)
+
+## See it in action
+
+The four modes compared on the same numbers:
+
+![Operations used by each mode, the shortest one outlined](docs/compare.png)
+
+| Empirical big O | Adaptive mode audit |
+|---|---|
+| ![Worst-case operations against size](docs/ps_bigo.png) | ![Where adaptive picks the best algorithm](docs/ps_audit.png) |
+
 ## Setup
 
 Clone this **inside your push_swap folder**:
